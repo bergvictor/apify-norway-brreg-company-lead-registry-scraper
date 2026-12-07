@@ -1,0 +1,19 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Norway Brreg B2B Company & CEO Registry Output",
+  "description": "Structured Norwegian B2B company records from official Bronnoysundregistrene (data.brreg.no) including Org.nr, legal form, NACE industry, employees, website, city, registration date, and CEO/Board Chair names.",
+  "properties": {
+    "companies": {
+      "type": "string",
+      "title": "Extracted Norwegian companies",
+      "description": "Dataset items with orgNumber, name, orgForm, employees, naceCode, naceDescription, city, postalCode, website, managingDirector, boardChair, registeredDate, and vatRegistered.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    },
+    "summary": {
+      "type": "string",
+      "title": "Run summary",
+      "description": "OUTPUT record with matched and pushed company counts.",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/OUTPUT"
+    }
+  }
+}

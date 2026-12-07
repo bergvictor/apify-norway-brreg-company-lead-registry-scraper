@@ -1,0 +1,19 @@
+{
+  "actorSpecification": 1,
+  "name": "norway-brreg-company-lead-registry-scraper",
+  "title": "Norway Brreg B2B Company, Newly Registered & CEO Registry Scraper (MCP)",
+  "description": "Fast zero-proxy Norwegian B2B company registry & lead extractor powered by official Bronnoysundregistrene (data.brreg.no). Filter by Oslo/municipality, NACE industry, headcount, org form (AS/ENK), newly registered startups, and enrich CEO & Board Chair names for n8n, Clay, and MCP agents.",
+  "version": "1.0",
+  "buildTag": "latest",
+  "minMemoryMbytes": 256,
+  "maxMemoryMbytes": 4096,
+  "defaultMemoryMbytes": 512,
+  "dockerfile": "../Dockerfile",
+  "dockerContextDir": "../",
+  "readme": "../README.md",
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  }
+}

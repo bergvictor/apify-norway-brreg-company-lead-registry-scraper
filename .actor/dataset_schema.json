@@ -1,0 +1,49 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "type": "object",
+    "properties": {
+      "orgNumber": { "type": "string" },
+      "name": { "type": "string" },
+      "orgForm": { "type": "string" },
+      "employees": { "type": "integer" },
+      "naceCode": { "type": ["string", "null"] },
+      "naceDescription": { "type": ["string", "null"] },
+      "website": { "type": ["string", "null"] },
+      "managingDirector": { "type": ["string", "null"] },
+      "boardChair": { "type": ["string", "null"] },
+      "city": { "type": ["string", "null"] },
+      "postalCode": { "type": ["string", "null"] },
+      "municipality": { "type": ["string", "null"] },
+      "streetAddress": { "type": ["string", "null"] },
+      "registeredDate": { "type": ["string", "null"] },
+      "foundedDate": { "type": ["string", "null"] },
+      "vatRegistered": { "type": "boolean" },
+      "bankrupt": { "type": "boolean" },
+      "brregUrl": { "type": "string" }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "Norwegian B2B Companies (Brreg)",
+      "transformation": {
+        "fields": ["orgNumber", "name", "orgForm", "employees", "managingDirector", "boardChair", "naceCode", "city", "website", "registeredDate"]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "orgNumber": { "label": "Org.nr", "format": "text" },
+          "name": { "label": "Company", "format": "text" },
+          "orgForm": { "label": "Form", "format": "text" },
+          "employees": { "label": "Employees", "format": "number" },
+          "managingDirector": { "label": "CEO (Daglig leder)", "format": "text" },
+          "boardChair": { "label": "Board Chair", "format": "text" },
+          "naceCode": { "label": "NACE", "format": "text" },
+          "city": { "label": "City", "format": "text" },
+          "website": { "label": "Website", "format": "link" },
+          "registeredDate": { "label": "Registered", "format": "text" }
+        }
+      }
+    }
+  }
+}

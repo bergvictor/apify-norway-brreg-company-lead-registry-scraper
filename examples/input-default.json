@@ -1,0 +1,9 @@
+{
+  "municipalityCodes": ["0301"],
+  "naceCodes": ["62.100"],
+  "orgForms": ["AS"],
+  "minEmployees": 10,
+  "excludeBankrupt": true,
+  "includeLeadership": true,
+  "maxCompanies": 10
+}

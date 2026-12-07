@@ -1,0 +1,77 @@
+{
+  "title": "Norway Brreg B2B Company & CEO Registry Scraper Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "nameQuery": {
+      "title": "Company name search (optional)",
+      "type": "string",
+      "description": "Filter companies matching this name substring (e.g. 'Tech', 'Klinikk', 'Eiendom').",
+      "editor": "textfield",
+      "default": ""
+    },
+    "orgNumbers": {
+      "title": "Specific Org.nr list (optional)",
+      "type": "array",
+      "description": "Look up exact 9-digit Norwegian organization numbers directly (overrides search filters when set).",
+      "editor": "stringList",
+      "default": []
+    },
+    "municipalityCodes": {
+      "title": "Municipality codes (e.g. 0301 = Oslo, 4601 = Bergen)",
+      "type": "array",
+      "description": "Optional 4-digit Norwegian kommunenummer filter (e.g. ['0301'] for Oslo, ['5001'] for Trondheim).",
+      "editor": "stringList",
+      "prefill": ["0301"]
+    },
+    "naceCodes": {
+      "title": "NACE industry codes (optional, SN2025 e.g. 62.100)",
+      "type": "array",
+      "description": "Filter by Norwegian SN2025 NACE industry code (e.g. ['62.100'] for software development, ['70.200'] for management consulting).",
+      "editor": "stringList",
+      "prefill": ["62.100"]
+    },
+    "orgForms": {
+      "title": "Organization forms (e.g. AS, ASA, ENK)",
+      "type": "array",
+      "description": "Filter by legal entity type (e.g. ['AS'] for Aksjeselskap).",
+      "editor": "stringList",
+      "prefill": ["AS"]
+    },
+    "minEmployees": {
+      "title": "Minimum employees",
+      "type": "integer",
+      "description": "Only return companies with at least this many registered employees (0 = any).",
+      "default": 5,
+      "minimum": 0,
+      "maximum": 50000
+    },
+    "registeredFromDate": {
+      "title": "Registered on/after date (YYYY-MM-DD, optional)",
+      "type": "string",
+      "description": "Find newly registered companies founded on or after this ISO date (great for fresh B2B lead alerts).",
+      "editor": "textfield",
+      "default": ""
+    },
+    "excludeBankrupt": {
+      "title": "Exclude bankrupt & liquidating companies",
+      "type": "boolean",
+      "description": "When enabled, excludes entities marked bankrupt (konkurs) or under liquidation.",
+      "default": true
+    },
+    "includeLeadership": {
+      "title": "Enrich CEO (Daglig leder) & Board Chair from /roller",
+      "type": "boolean",
+      "description": "Fetch official Brreg roles to include managingDirector and boardChair names for each company.",
+      "default": true
+    },
+    "maxCompanies": {
+      "title": "Max companies to return",
+      "type": "integer",
+      "description": "Maximum number of Norwegian companies to extract (1 to 2000).",
+      "default": 50,
+      "minimum": 1,
+      "maximum": 2000
+    }
+  }
+}

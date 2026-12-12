@@ -1,5 +1,7 @@
 # Norway Brreg B2B Company, Newly Registered & CEO Registry Scraper (n8n / MCP)
 
+> **Try live Norway Brreg + CEO lookup free in your browser (zero signup):** https://vimplement-tools.pages.dev/norway-brreg-lookup/
+
 Fast, zero-proxy **Norwegian B2B company & leadership lead extractor** powered directly by Norway's official public **Brønnøysundregistrene (`data.brreg.no`)** registry. Pull verified Norwegian `AS`/`ASA`/`ENK` companies filtered by city/municipality, NACE industry, headcount, or **freshly registered startups** — complete with **CEO (`Daglig leder`) & Board Chair (`Styrets leder`)** names ready for **n8n, Clay, HubSpot, and AI MCP agents**.
 
 ## Why use this instead of expensive Nordic B2B subscriptions?

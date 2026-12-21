@@ -5,10 +5,11 @@
 
 Fast, zero-proxy **Norwegian B2B company & leadership lead extractor** powered directly by Norway's official **Brønnøysundregistrene (`data.brreg.no`)** registry — pull verified `AS`/`ASA`/`ENK` companies with **CEO (`Daglig leder`) & Board Chair (`Styrets leder`)** roles for **n8n, Clay, HubSpot, and MCP AI agents** at **`$5 / 1,000` companies** (`$0.005/company`, `$0/mo` minimum).
 
-> **Try free & compare before you automate:**
+> **Try free & prepare for Mandatory B2B EHF 3.0 law effective Jan 1, 2027:**
 > - **Free Live Browser Checker (zero signup):** [Free Norway Brreg Company & CEO Lookup](https://vimplement-tools.pages.dev/norway-brreg-lookup/)
+> - **Norway EHF 3.0 / ELMA 2027 Check & Import Kit (`790 kr`):** [Free Live ELMA / Peppol Lookup & Fiken / Conta / Tripletex / PowerOffice Kit](https://www.vimplement.no/ehf) · [Python Bulk ELMA Lookup & `Prop. 44 L` Guide](https://vimplement-tools.pages.dev/guides/norway-ehf-2027-elma-peppol-lookup-guide/)
 > - **BOFU Comparison & Guide:** [B2B Lead Enrichment & RAG API Suite (vs Clay & Apollo)](https://vimplement-tools.pages.dev/b2b-lead-enrichment-rag-api/) · [Claude Code MCP Data APIs Guide](https://vimplement-tools.pages.dev/guides/claude-code-mcp-data-apis/)
-> - **Ecosystem & Setup:** [22 Free Tools](https://vimplement-tools.pages.dev) · [22 MIT n8n Workflows](https://vimplement-tools.pages.dev/n8n-templates/) · [22 Live APIs](https://apify.com/vimplement) · [Done-For-You 48h Pipeline Setup (`$299` flat)](https://vimplement-tools.pages.dev/dfy-setup/?preset=b2b)
+> - **Ecosystem & Setup:** [22 Free Tools](https://vimplement-tools.pages.dev) · [22 MIT n8n Workflows](https://vimplement-tools.pages.dev/n8n-templates/) · [22 Live APIs](https://apify.com/vimplement) · [Done-For-You 48h Brreg + ELMA Pipeline Setup (`$299` flat)](https://vimplement-tools.pages.dev/dfy-setup/?preset=brreg)
 
 ## Why Use This API vs Proff Forvalt, Vainu & Dun & Bradstreet Norway
 
@@ -40,13 +41,21 @@ Add this to Claude Desktop, Claude Code, Cursor, VS Code, or Windsurf (or genera
 ```
 
 - **n8n Synchronous Endpoint:** `POST https://api.apify.com/v2/acts/vimplement~norway-brreg-company-lead-registry-scraper/run-sync-get-dataset-items`
-- **Done-For-You 48h Nordic B2B Pipeline (`$299` flat):** [Get daily new-AS alerts + CEO enrichment wired into HubSpot, Clay, Slack, or n8n](https://vimplement-tools.pages.dev/dfy-setup/?preset=b2b) — `$0` retainer.
+- **Done-For-You 48h Nordic B2B Pipeline (`$299` flat):** [Get daily new-AS alerts, CEO enrichment & ELMA EHF checks wired into HubSpot, Clay, Slack, or n8n](https://vimplement-tools.pages.dev/dfy-setup/?preset=brreg) — `$0` retainer.
+
+## Norway EHF 3.0 / ELMA 2027 Compliance Check
+
+Under Norway's **Mandatory B2B EHF 3.0 law effective Jan 1, 2027** (`Prop. 44 L`), bookkeeping-obligated Norwegian businesses must issue electronic B2B invoices (EHF 3.0 / Peppol BIS) to other bookkeeping-obligated companies. Because every record exported by this Actor includes the verified 9-digit Brreg `organisasjonsnummer` (`orgNumber`), finance, RevOps, and ERP teams can pair Brreg company exports directly with ELMA / Peppol recipient verification before onboarding or billing:
+
+- **Free Live ELMA / Peppol Lookup & `790 kr` Self-Serve EHF 3.0 Import Kit:** Check which Norwegian `organisasjonsnummer` customers can receive EHF invoices today (zero signup, no numbers stored), or download the `790 kr` one-time self-serve import kit for **Fiken, Conta, Tripletex, and PowerOffice** (browser-local Excel/CSV converter, step-by-step migration guides, sample files, and pre-invoice checklist) at [vimplement.no/ehf](https://www.vimplement.no/ehf).
+- **Python Bulk ELMA Lookup & `Prop. 44 L` Technical Guide:** Run automated batch Peppol SML / Digdir ELMA checks against your Brreg `orgNumber` exports and review the Jan 1, 2027 and Jan 1, 2030 statutory rules in our [Norway EHF 3.0 & ELMA 2027 Mandate Guide](https://vimplement-tools.pages.dev/guides/norway-ehf-2027-elma-peppol-lookup-guide/).
+- **Optional Done-For-You 48-Hour Brreg + ELMA Pipeline (`$299` flat):** Want Brreg `data.brreg.no` company/CEO extraction and automated ELMA EHF-readiness checks wired into n8n, HubSpot, Clay, Slack, or your ERP workflow without retainers? [Book the 48-hour Brreg + ELMA pipeline setup](https://vimplement-tools.pages.dev/dfy-setup/?preset=brreg).
 
 ## Why use this instead of expensive Nordic B2B subscriptions?
 - **Official Norwegian government registry data** — Zero scraping fragility, zero proxy cost, sub-2-second response.
 - **High-intent B2B trigger filtering** — Use `registeredFromDate` to pull every new `AS` founded this week in Oslo (`0301`), Bergen (`4601`), Trondheim (`5001`), or Stavanger (`1103`).
 - **Automatic CEO & Board Chair enrichment** — Reads official `/roller` data so you get decision-maker names alongside `orgNumber`, `employees`, `naceCode`, `website`, `city`, and `vatRegistered`.
-- **Two-step Nordic outbound pipeline** — Pipe the extracted `website` domains straight into our [Website Contact, Ad Pixel & Tech Stack Enricher](https://apify.com/vimplement/website-contact-pixel-tech-enricher) and [B2B Email Verifier](https://apify.com/vimplement/b2b-email-mx-smtp-deliverability-verifier)!
+- **Two-step Nordic outbound pipeline** — Pipe the extracted `website` domains straight into our [Website Contact, Ad Pixel & Tech Stack Enricher](https://apify.com/vimplement/website-contact-pixel-tech-enricher) and [B2B Email Verifier](https://apify.com/vimplement/b2b-email-mx-smtp-deliverability-verifier).
 
 ## Example Input
 ```json
@@ -95,7 +104,7 @@ Connect this Actor alongside all **22 Live APIs** in seconds:
 - **Interactive MCP Config Generator:** [vimplement-tools.pages.dev/mcp-server/](https://vimplement-tools.pages.dev/mcp-server/) — 1-click copy configs for Claude Desktop, Claude Code, Cursor, VS Code, Windsurf, and n8n.
 - **22 Free MIT n8n Workflows:** [vimplement-tools.pages.dev/n8n-templates/](https://vimplement-tools.pages.dev/n8n-templates/) — 1-click copy or download ready-to-import JSON templates (also on [GitHub](https://github.com/bergvictor/vimplement-mcp-toolkit)).
 - **22 Free Live Browser Tools:** [vimplement-tools.pages.dev](https://vimplement-tools.pages.dev) — zero-signup live checkers including our [Free Norway Brreg + CEO Lookup](https://vimplement-tools.pages.dev/norway-brreg-lookup/).
-- **Done-For-You 48h Pipeline Setup (`$299` flat):** [Book a custom Slack / HubSpot / Clay / n8n setup](https://vimplement-tools.pages.dev/dfy-setup/?preset=b2b) — live in 48 hours, fixed price, no retainers.
+- **Done-For-You 48h Pipeline Setup (`$299` flat):** [Book a custom Brreg + ELMA / Slack / HubSpot / Clay / n8n setup](https://vimplement-tools.pages.dev/dfy-setup/?preset=brreg) — live in 48 hours, fixed price, no retainers.
 
 ---
 

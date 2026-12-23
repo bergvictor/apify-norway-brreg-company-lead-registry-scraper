@@ -1,9 +1,9 @@
 # Norway Brreg B2B Company, Newly Registered & CEO Registry Scraper (n8n / MCP)
 
 [![Watch 45s Live Demo on YouTube](https://img.youtube.com/vi/H3z3sIRkDQ4/maxresdefault.jpg)](https://youtu.be/H3z3sIRkDQ4)
-> **Watch the live walkthrough:** [Norway Brreg B2B Companies & CEO Scraper API ($5/1k | data.brreg.no n8n + MCP Demo)](https://youtu.be/H3z3sIRkDQ4)
+> **Watch the live walkthrough:** [Norway Brreg B2B Companies & CEO Scraper API ($2.50/1k | data.brreg.no n8n + MCP Demo)](https://youtu.be/H3z3sIRkDQ4)
 
-Fast, zero-proxy **Norwegian B2B company & leadership lead extractor** powered directly by Norway's official **Brønnøysundregistrene (`data.brreg.no`)** registry — pull verified `AS`/`ASA`/`ENK` companies with **CEO (`Daglig leder`) & Board Chair (`Styrets leder`)** roles for **n8n, Clay, HubSpot, and MCP AI agents** at **`$5 / 1,000` companies** (`$0.005/company`, `$0/mo` minimum).
+Fast, zero-proxy **Norwegian B2B company & leadership lead extractor** powered directly by Norway's official **Brønnøysundregistrene (`data.brreg.no`)** registry — pull verified `AS`/`ASA`/`ENK` companies with **CEO (`Daglig leder`) & Board Chair (`Styrets leder`)** roles for **n8n, Clay, HubSpot, and MCP AI agents** at **`$2.50 / 1,000` companies** (`$0.0025/company` on Free; down to **`$1.50 / 1,000`** on Gold — up to 40% off, `$0.00005` start, `$0/mo` minimum).
 
 > **Try free & prepare for Mandatory B2B EHF 3.0 law effective Jan 1, 2027:**
 > - **Free Live Browser Checker (zero signup):** [Free Norway Brreg Company & CEO Lookup](https://vimplement-tools.pages.dev/norway-brreg-lookup/)
@@ -15,7 +15,7 @@ Fast, zero-proxy **Norwegian B2B company & leadership lead extractor** powered d
 
 | Feature | This Actor (`vimplement`) | Proff Forvalt | Vainu | Dun & Bradstreet Norway |
 | --- | --- | --- | --- | --- |
-| **Pricing** | **`$5 / 1,000` companies** (`$0.005/company`, `$0/mo`) | `~NOK 12,490+/yr` business tier | `~€3,500–€4,500+/yr` annual plan | Custom enterprise annual contract |
+| **Pricing** | **`$2.50 / 1,000` companies** (`$0.0025/company`; Gold **`$1.50/1k`**, `$0.00005` start, `$0/mo`) | `~NOK 12,490+/yr` business tier | `~€3,500–€4,500+/yr` annual plan | Custom enterprise annual contract |
 | **Data Source** | **Live official `data.brreg.no` + `/roller` API** | Aggregated portal & credit DB | Cached Nordic company index | Proprietary enterprise DB |
 | **CEO & Board Roles** | **Included (`managingDirector` + `boardChair`)** | Included (export limits apply) | Add-on / tier-dependent | Tier & module-dependent |
 | **Startup & NACE Filters** | **`registeredFromDate`, SN2025 NACE, city, `orgForms`** | Saved portal lists | CRM sync & trigger modules | Sales-quoted API filters |
@@ -93,8 +93,17 @@ Under Norway's **Mandatory B2B EHF 3.0 law effective Jan 1, 2027** (`Prop. 44 L`
 ```
 
 ## Fair Pay-Per-Event Pricing
-- **`$0.005` per extracted company** (`$5.00` per 1,000 verified Norwegian companies with CEO & Board Chair enrichment)
-- **`$0.001` Actor start fee**
+- **Actor start (`apify-actor-start`):** `$0.00005` per run (per GB memory, min 1 event)
+- **Per extracted company (`company-extracted`):** includes CEO & Board Chair enrichment when enabled, with automatic Apify tier discounts up to **40% off**
+
+| Apify Plan Tier | Per Company (`company-extracted`) | Per 1,000 Companies | Volume Discount |
+| --- | --- | --- | --- |
+| **FREE** | `$0.0025` | **`$2.50`** | Standard |
+| **BRONZE** | `$0.0021` | **`$2.10`** | 16% off |
+| **SILVER** | `$0.00175` | **`$1.75`** | 30% off |
+| **GOLD / PLATINUM / DIAMOND** | `$0.0015` | **`$1.50`** | **40% off** |
+
+> **Cost example:** Exporting `1,000` verified Norwegian `AS` companies with CEO & Board Chair roles costs **`$2.50`** on Free (or **`$1.50`** on Gold) + `$0.00005` start — vs `~NOK 12,490+/yr` on Proff Forvalt or `~€3,500+/yr` on Vainu.
 
 ## Official Global MCP Registry & Interactive Setup Hubs
 
@@ -109,12 +118,12 @@ Connect this Actor alongside all **22 Live APIs** in seconds:
 ---
 
 ### More Fast Zero-Proxy APIs by Victor (`vimplement` — 22 Live APIs)
-- [Website Contact, Ad Pixel & Tech Stack Enricher](https://apify.com/vimplement/website-contact-pixel-tech-enricher) — Enrich websites with emails, phones, ad pixels & tech stack (`$5/1k`).
-- [B2B Email Verifier: MX, SPF, DMARC & Provider Check](https://apify.com/vimplement/b2b-email-mx-smtp-deliverability-verifier) — Verify scraped B2B emails before sending (`$3/1k`).
+- [Website Contact, Ad Pixel & Tech Stack Enricher](https://apify.com/vimplement/website-contact-pixel-tech-enricher) — Enrich websites with emails, phones, ad pixels & tech stack (`$2/1k`).
+- [B2B Email Verifier: MX, SPF, DMARC & Provider Check](https://apify.com/vimplement/b2b-email-mx-smtp-deliverability-verifier) — Verify scraped B2B emails before sending (`$1.50/1k`).
 - [Website & Docs to LLM Markdown RAG Crawler](https://apify.com/vimplement/website-to-llm-markdown-rag-crawler) — Clean `llms.txt` & sitemap RAG Markdown (`$2/1k`).
 - [Shopify Store Product, Price, Discount & Stock Scraper](https://apify.com/vimplement/shopify-store-product-catalog-monitor) — Fast DTC price & stock monitor (`$1/1k`).
 - [PDF & Document to Markdown](https://apify.com/vimplement/document-to-markdown) — OCR + clean document conversion.
 - [Career Site Job Scraper](https://apify.com/vimplement/career-site-jobs) — Direct ATS career page job extractor.
-- [AI Search (GEO) & llms.txt Readiness Auditor](https://apify.com/vimplement/ai-search-geo-llms-txt-readiness-auditor) — Audit `robots.txt` AI bots (`GPTBot`, `ClaudeBot`, `PerplexityBot`), `/llms.txt`, `sitemap.xml`, Schema.org & 0–100 GEO score (`$5/1k`).
-- [Podcast Host Email, RSS Feed & Episode Scraper](https://apify.com/vimplement/podcast-rss-host-email-episode-scraper) — Zero-proxy Apple Podcasts & RSS host `<itunes:email>`, active status, sponsors, MP3 & transcripts (`$5/1k`).
+- [AI Search (GEO) & llms.txt Readiness Auditor](https://apify.com/vimplement/ai-search-geo-llms-txt-readiness-auditor) — Audit `robots.txt` AI bots (`GPTBot`, `ClaudeBot`, `PerplexityBot`), `/llms.txt`, `sitemap.xml`, Schema.org & 0–100 GEO score (`$2/1k`).
+- [Podcast Host Email, RSS Feed & Episode Scraper](https://apify.com/vimplement/podcast-rss-host-email-episode-scraper) — Zero-proxy Apple Podcasts & RSS host `<itunes:email>`, active status, sponsors, MP3 & transcripts (`$2/1k`).
 - [Browse all 22 Zero-Proxy Apify APIs](https://apify.com/vimplement) — Nordic B2B registries, EU TED tenders, ATS jobs, PDF/OCR Markdown, SEC EDGAR, CISA KEV, USASpending, SAM.gov, Federal Register, OpenFDA & ClinicalTrials.

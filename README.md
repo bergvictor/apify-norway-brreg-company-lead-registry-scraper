@@ -7,9 +7,9 @@ Fast, zero-proxy **Norwegian B2B company & leadership lead extractor** powered d
 
 > **Try free & prepare for Mandatory B2B EHF 3.0 law effective Jan 1, 2027:**
 > - **Free Live Browser Checker (zero signup):** [Free Norway Brreg Company & CEO Lookup](https://vimplement-tools.pages.dev/norway-brreg-lookup/)
-> - **Norway EHF 3.0 / ELMA 2027 Check & Import Kit (`790 kr`):** [Free Live ELMA / Peppol Lookup & Fiken / Conta / Tripletex / PowerOffice Kit](https://www.vimplement.no/ehf) · [Python Bulk ELMA Lookup & `Prop. 44 L` Guide](https://vimplement-tools.pages.dev/guides/norway-ehf-2027-elma-peppol-lookup-guide/)
-> - **BOFU Comparison & Guide:** [B2B Lead Enrichment & RAG API Suite (vs Clay & Apollo)](https://vimplement-tools.pages.dev/b2b-lead-enrichment-rag-api/) · [Claude Code MCP Data APIs Guide](https://vimplement-tools.pages.dev/guides/claude-code-mcp-data-apis/)
-> - **Ecosystem & Setup:** [22 Free Tools](https://vimplement-tools.pages.dev) · [22 MIT n8n Workflows](https://vimplement-tools.pages.dev/n8n-templates/) · [22 Live APIs](https://apify.com/vimplement) · [Async Done-For-You 48h Brreg + ELMA Setup (`$299` flat)](https://vimplement-tools.pages.dev/dfy-setup/?preset=brreg)
+> - **Norway EHF 3.0 (Jan 1, 2027) ELMA Checker & `790 kr` Kit:** [Free Live ELMA / Peppol Lookup & Fiken / Conta / Tripletex / PowerOffice Kit](https://www.vimplement.no/ehf) · [Brreg API + ELMA EHF 2027 Python & n8n Guide](https://vimplement-tools.pages.dev/guides/norway-brreg-api-elma-ehf-2027-python-n8n/) · [`Prop. 44 L` Bulk ELMA Guide](https://vimplement-tools.pages.dev/guides/norway-ehf-2027-elma-peppol-lookup-guide/)
+> - **Zero-Auth Remote MCP & `x402` Pay-Per-Call (0 API keys):** [`/api/mcp` Remote MCP (`15` live tools incl. `norway_brreg_companies`)](https://vimplement-tools.pages.dev/api/mcp) · [`x402` Base USDC (`$0.005–$0.01/call`)](https://vimplement-tools.pages.dev/x402/) · [OpenAPI 3.0.3](https://vimplement-tools.pages.dev/api/x402/openapi.json)
+> - **Done-For-You 48-Hour Automation (`$499–$1,499`):** [Fixed-Price n8n / Slack / CRM / EHF 3.0 Packages](https://vimplement-tools.pages.dev/automation-packages/) · [22 MIT n8n Workflows](https://vimplement-tools.pages.dev/n8n-templates/) · [22 Live APIs](https://apify.com/vimplement) · [Lightweight `$299` Brreg + ELMA Async Setup](https://vimplement-tools.pages.dev/dfy-setup/?preset=brreg)
 
 ## Why Use This API vs Proff Forvalt, Vainu & Dun & Bradstreet Norway
 
@@ -41,15 +41,20 @@ Add this to Claude Desktop, Claude Code, Cursor, VS Code, or Windsurf (or genera
 ```
 
 - **n8n Synchronous Endpoint:** `POST https://api.apify.com/v2/acts/vimplement~norway-brreg-company-lead-registry-scraper/run-sync-get-dataset-items`
-- **Optional Done-For-You 48h Async Nordic B2B Pipeline (`$299` flat):** [Request an async pipeline for daily new-AS alerts, CEO enrichment & ELMA EHF checks wired into HubSpot, Clay, Slack, or n8n](https://vimplement-tools.pages.dev/dfy-setup/?preset=brreg) — `$0` retainer, no calls required.
+
+### Zero-Auth Remote MCP, x402 Base USDC & Done-For-You Automation
+
+- **Zero-Auth Remote MCP (`15` live tools, `0` API keys):** Connect Claude Code, Cursor, or any MCP agent directly to [`https://vimplement-tools.pages.dev/api/mcp`](https://vimplement-tools.pages.dev/api/mcp) (`claude mcp add --transport http vimplement-remote "https://vimplement-tools.pages.dev/api/mcp"` — includes `norway_brreg_companies` + 14 live tools) or generate 1-click configs at [vimplement-tools.pages.dev/mcp-server/](https://vimplement-tools.pages.dev/mcp-server/).
+- **`x402` Base Mainnet USDC Pay-Per-Call (`$0.005–$0.01`, zero signup):** Query Norway Brreg directly at [`/api/x402/brreg`](https://vimplement-tools.pages.dev/api/x402/brreg) (`$0.005/call`, zero API keys) or explore all 15 endpoints at [vimplement-tools.pages.dev/x402/](https://vimplement-tools.pages.dev/x402/) and [OpenAPI 3.0.3 spec (`/api/x402/openapi.json`)](https://vimplement-tools.pages.dev/api/x402/openapi.json).
+- **Done-For-You 48-Hour n8n / Slack / CRM Automation Packages (`$499–$1,499`):** Fixed-price builds shipped in 48 hours to 4 days (`$499` n8n workflow, `$999` Automated Invoice & Norway EHF 3.0 Nudge or missed-call CRM capture, `$1,499` tender/SecOps Slack router — full ownership, `$0` retainer) at [vimplement-tools.pages.dev/automation-packages/](https://vimplement-tools.pages.dev/automation-packages/), or request a lightweight [`$299` async single-Actor Brreg + ELMA preset](https://vimplement-tools.pages.dev/dfy-setup/?preset=brreg).
 
 ## Norway EHF 3.0 / ELMA 2027 Compliance Check
 
 Under Norway's **Mandatory B2B EHF 3.0 law effective Jan 1, 2027** (`Prop. 44 L`), bookkeeping-obligated Norwegian businesses must issue electronic B2B invoices (EHF 3.0 / Peppol BIS) to other bookkeeping-obligated companies. Because every record exported by this Actor includes the verified 9-digit Brreg `organisasjonsnummer` (`orgNumber`), finance, RevOps, and ERP teams can pair Brreg company exports directly with ELMA / Peppol recipient verification before onboarding or billing:
 
 - **Free Live ELMA / Peppol Lookup & `790 kr` Self-Serve EHF 3.0 Import Kit:** Check which Norwegian `organisasjonsnummer` customers can receive EHF invoices today (zero signup, no numbers stored), or download the `790 kr` one-time self-serve import kit for **Fiken, Conta, Tripletex, and PowerOffice** (browser-local Excel/CSV converter, step-by-step migration guides, sample files, and pre-invoice checklist) at [vimplement.no/ehf](https://www.vimplement.no/ehf).
-- **Python Bulk ELMA Lookup & `Prop. 44 L` Technical Guide:** Run automated batch Peppol SML / Digdir ELMA checks against your Brreg `orgNumber` exports and review the Jan 1, 2027 and Jan 1, 2030 statutory rules in our [Norway EHF 3.0 & ELMA 2027 Mandate Guide](https://vimplement-tools.pages.dev/guides/norway-ehf-2027-elma-peppol-lookup-guide/).
-- **Optional Done-For-You 48-Hour Async Brreg + ELMA Pipeline (`$299` flat):** Want Brreg `data.brreg.no` company/CEO extraction and automated ELMA EHF-readiness checks wired into n8n, HubSpot, Clay, Slack, or your ERP workflow without calls or retainers? [Request the async 48-hour Brreg + ELMA pipeline setup](https://vimplement-tools.pages.dev/dfy-setup/?preset=brreg).
+- **Complete Python & n8n Brreg API + ELMA 2027 Guide:** End-to-end zero-dependency Python 3 and n8n walkthrough combining `data.brreg.no` companies & `/roller` CEO/Chair roles with live EHF 3.0 / ELMA 2027 checks, Remote MCP, `x402`, and Apify PPE in [How to Query Norway Brreg API & Check EHF 3.0 / ELMA 2027 Readiness in Python and n8n](https://vimplement-tools.pages.dev/guides/norway-brreg-api-elma-ehf-2027-python-n8n/) (plus our [Python Bulk ELMA Lookup & `Prop. 44 L` Reference](https://vimplement-tools.pages.dev/guides/norway-ehf-2027-elma-peppol-lookup-guide/)).
+- **Done-For-You 48-Hour Brreg + EHF 3.0 Automation (`$499–$1,499`):** Wire daily new-AS alerts, CEO enrichment, and automated EHF 3.0 / ELMA invoice nudges into n8n, HubSpot, Clay, Slack, or your ERP with [Fixed-Price Automation Packages](https://vimplement-tools.pages.dev/automation-packages/) (or the [`$299` async Brreg + ELMA single-Actor setup](https://vimplement-tools.pages.dev/dfy-setup/?preset=brreg)).
 
 ## Why use this instead of expensive Nordic B2B subscriptions?
 - **Official Norwegian government registry data** — Zero scraping fragility, zero proxy cost, sub-2-second response.
@@ -105,25 +110,27 @@ Under Norway's **Mandatory B2B EHF 3.0 law effective Jan 1, 2027** (`Prop. 44 L`
 
 > **Cost example:** Exporting `1,000` verified Norwegian `AS` companies with CEO & Board Chair roles costs **`$2.50`** on Free (or **`$1.50`** on Gold) + `$0.00005` start — vs `~NOK 12,490+/yr` on Proff Forvalt or `~€3,500+/yr` on Vainu.
 
-## Official Global MCP Registry & Interactive Setup Hubs
+## Official Global MCP Registry, Remote MCP, x402 & Automation Hubs
 
-Connect this Actor alongside all **22 Live APIs** in seconds:
+Connect this Actor alongside our **Zero-Auth Remote MCP (`15` live tools)**, **`x402` Base USDC agent APIs**, and **22 Live Apify APIs**:
 
+- **Zero-Auth Remote MCP (`15` live tools, `0` API keys):** [`https://vimplement-tools.pages.dev/api/mcp`](https://vimplement-tools.pages.dev/api/mcp) (`norway_brreg_companies` + 14 live tools) & [Interactive MCP Config Generator](https://vimplement-tools.pages.dev/mcp-server/) — 1-click copy configs for Claude Desktop, Claude Code, Cursor, VS Code, Windsurf, and n8n.
+- **`x402` Base Mainnet USDC Pay-Per-Call (`$0.005–$0.01`, zero signup):** [vimplement-tools.pages.dev/x402/](https://vimplement-tools.pages.dev/x402/) & [OpenAPI 3.0.3 Spec (`/api/x402/openapi.json`)](https://vimplement-tools.pages.dev/api/x402/openapi.json) — pay `$0.005/call` directly at [`/api/x402/brreg`](https://vimplement-tools.pages.dev/api/x402/brreg) with zero signup.
+- **Done-For-You 48-Hour n8n / Slack / CRM Automation Packages (`$499–$1,499`):** [vimplement-tools.pages.dev/automation-packages/](https://vimplement-tools.pages.dev/automation-packages/) — fixed-price builds delivered in 48 hours to 4 days (including `$999` Automated Invoice & Norway EHF 3.0 Nudge; `$0` retainer), plus optional [`$299` async single-Actor Brreg + ELMA setup](https://vimplement-tools.pages.dev/dfy-setup/?preset=brreg).
+- **Norway EHF 3.0 (Jan 1, 2027) & Brreg Technical Guides:** [Free ELMA Lookup & `790 kr` EHF Import Kit (`vimplement.no/ehf`)](https://www.vimplement.no/ehf) · [Norway Brreg API & ELMA EHF 2027 Python/n8n Guide](https://vimplement-tools.pages.dev/guides/norway-brreg-api-elma-ehf-2027-python-n8n/) · [B2B Lead Enrichment & RAG API Suite](https://vimplement-tools.pages.dev/b2b-lead-enrichment-rag-api/) · [Claude Code MCP Data APIs Guide](https://vimplement-tools.pages.dev/guides/claude-code-mcp-data-apis/).
 - **Official Global MCP Registry (`v1.22.0`):** [`io.github.bergvictor/vimplement-mcp-toolkit`](https://registry.modelcontextprotocol.io/v0/servers?search=vimplement) — live listing in the official Model Context Protocol Registry.
-- **Interactive MCP Config Generator:** [vimplement-tools.pages.dev/mcp-server/](https://vimplement-tools.pages.dev/mcp-server/) — 1-click copy configs for Claude Desktop, Claude Code, Cursor, VS Code, Windsurf, and n8n.
 - **22 Free MIT n8n Workflows:** [vimplement-tools.pages.dev/n8n-templates/](https://vimplement-tools.pages.dev/n8n-templates/) — 1-click copy or download ready-to-import JSON templates (also on [GitHub](https://github.com/bergvictor/vimplement-mcp-toolkit)).
 - **22 Free Live Browser Tools:** [vimplement-tools.pages.dev](https://vimplement-tools.pages.dev) — zero-signup live checkers including our [Free Norway Brreg + CEO Lookup](https://vimplement-tools.pages.dev/norway-brreg-lookup/).
-- **Optional Done-For-You 48h Async Pipeline Setup (`$299` flat):** [Request an async Brreg + ELMA / Slack / HubSpot / Clay / n8n setup](https://vimplement-tools.pages.dev/dfy-setup/?preset=brreg) — delivered async in 48 hours, fixed price, no calls or retainers.
 
 ---
 
 ### More Fast Zero-Proxy APIs by Victor (`vimplement` — 22 Live APIs)
-- [Website Contact, Ad Pixel & Tech Stack Enricher](https://apify.com/vimplement/website-contact-pixel-tech-enricher) — Enrich websites with emails, phones, ad pixels & tech stack (`$2/1k`).
-- [B2B Email Verifier: MX, SPF, DMARC & Provider Check](https://apify.com/vimplement/b2b-email-mx-smtp-deliverability-verifier) — Verify scraped B2B emails before sending (`$1.50/1k`).
-- [Website & Docs to LLM Markdown RAG Crawler](https://apify.com/vimplement/website-to-llm-markdown-rag-crawler) — Clean `llms.txt` & sitemap RAG Markdown (`$2/1k`).
-- [Shopify Store Product, Price, Discount & Stock Scraper](https://apify.com/vimplement/shopify-store-product-catalog-monitor) — Fast DTC price & stock monitor (`$1/1k`).
-- [PDF & Document to Markdown](https://apify.com/vimplement/document-to-markdown) — OCR + clean document conversion.
-- [Career Site Job Scraper](https://apify.com/vimplement/career-site-jobs) — Direct ATS career page job extractor.
-- [AI Search (GEO) & llms.txt Readiness Auditor](https://apify.com/vimplement/ai-search-geo-llms-txt-readiness-auditor) — Audit `robots.txt` AI bots (`GPTBot`, `ClaudeBot`, `PerplexityBot`), `/llms.txt`, `sitemap.xml`, Schema.org & 0–100 GEO score (`$2/1k`).
-- [Podcast Host Email, RSS Feed & Episode Scraper](https://apify.com/vimplement/podcast-rss-host-email-episode-scraper) — Zero-proxy Apple Podcasts & RSS host `<itunes:email>`, active status, sponsors, MP3 & transcripts (`$2/1k`).
+- [Website Contact, Ad Pixel & Tech Stack Enricher](https://apify.com/vimplement/website-contact-pixel-tech-enricher) — Enrich websites with emails, phones, ad pixels & tech stack (`$2/1k` Free, `$1.20/1k` Gold).
+- [B2B Email Verifier: MX, SPF, DMARC & Provider Check](https://apify.com/vimplement/b2b-email-mx-smtp-deliverability-verifier) — Verify scraped B2B emails before sending (`$1.50/1k` Free, `$0.90/1k` Gold).
+- [Website & Docs to LLM Markdown RAG Crawler](https://apify.com/vimplement/website-to-llm-markdown-rag-crawler) — Clean `llms.txt` & sitemap RAG Markdown (`$2/1k` Free, `$1.20/1k` Gold).
+- [Shopify Store Product, Price, Discount & Stock Scraper](https://apify.com/vimplement/shopify-store-product-catalog-monitor) — Fast DTC price & stock monitor (`$1/1k` Free, `$0.60/1k` Gold).
+- [PDF & Document to Markdown](https://apify.com/vimplement/document-to-markdown) — OCR + clean document conversion (`$4/1k` Free, `$2.80/1k` Gold).
+- [Career Site Job Scraper](https://apify.com/vimplement/career-site-jobs) — Direct ATS career page job extractor (`$2/1k` Free, `$1.40/1k` Gold).
+- [AI Search (GEO) & llms.txt Readiness Auditor](https://apify.com/vimplement/ai-search-geo-llms-txt-readiness-auditor) — Audit `robots.txt` AI bots (`GPTBot`, `ClaudeBot`, `PerplexityBot`), `/llms.txt`, `sitemap.xml`, Schema.org & 0–100 GEO score (`$2/1k` Free, `$1.20/1k` Gold).
+- [Podcast Host Email, RSS Feed & Episode Scraper](https://apify.com/vimplement/podcast-rss-host-email-episode-scraper) — Zero-proxy Apple Podcasts & RSS host `<itunes:email>`, active status, sponsors, MP3 & transcripts (`$2/1k` Free, `$1.20/1k` Gold).
 - [Browse all 22 Zero-Proxy Apify APIs](https://apify.com/vimplement) — Nordic B2B registries, EU TED tenders, ATS jobs, PDF/OCR Markdown, SEC EDGAR, CISA KEV, USASpending, SAM.gov, Federal Register, OpenFDA & ClinicalTrials.

@@ -1,12 +1,13 @@
 {
   "title": "Norway Brreg B2B Company & CEO Registry Scraper Input",
+  "description": "Click Start to preview 10 Oslo companies (~$0.025) — or type any company name / 9-digit orgnr in Name Query for instant lookup.",
   "type": "object",
   "schemaVersion": 1,
   "properties": {
     "nameQuery": {
-      "title": "Company name search (optional)",
+      "title": "Company name or 9-digit Org.nr (optional)",
       "type": "string",
-      "description": "Filter companies matching this name substring (e.g. 'Tech', 'Klinikk', 'Eiendom').",
+      "description": "Search companies by name substring (e.g. 'Equinor', 'DNB', 'Klinikk') or paste a 9-digit Norwegian org.nr (e.g. '923609016') for instant lookup.",
       "editor": "textfield",
       "default": ""
     },
@@ -20,30 +21,32 @@
     "municipalityCodes": {
       "title": "Municipality codes (e.g. 0301 = Oslo, 4601 = Bergen)",
       "type": "array",
-      "description": "Optional 4-digit Norwegian kommunenummer filter (e.g. ['0301'] for Oslo, ['5001'] for Trondheim).",
+      "description": "Optional 4-digit Norwegian kommunenummer filter (e.g. ['0301'] for Oslo, ['5001'] for Trondheim). Clear to search all of Norway.",
       "editor": "stringList",
-      "prefill": ["0301"]
+      "prefill": ["0301"],
+      "default": []
     },
     "naceCodes": {
       "title": "NACE industry codes (optional, SN2025 e.g. 62.100)",
       "type": "array",
       "description": "Filter by Norwegian SN2025 NACE industry code (e.g. ['62.100'] for software development, ['70.200'] for management consulting).",
       "editor": "stringList",
-      "prefill": ["62.100"]
+      "prefill": [],
+      "default": []
     },
     "orgForms": {
       "title": "Organization forms (e.g. AS, ASA, ENK)",
       "type": "array",
       "description": "Filter by legal entity type (e.g. ['AS'] for Aksjeselskap).",
       "editor": "stringList",
-      "prefill": ["AS"]
+      "prefill": [],
+      "default": []
     },
     "minEmployees": {
       "title": "Minimum employees",
       "type": "integer",
       "description": "Only return companies with at least this many registered employees (0 = any).",
-      "prefill": 10,
-      "default": 5,
+      "default": 0,
       "minimum": 0,
       "maximum": 50000
     },

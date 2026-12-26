@@ -105,9 +105,11 @@ async def search_brreg_companies(
     concurrency: int = 10,
 ) -> list[dict]:
     rows: list[dict] = []
-    seen: set[str] = set()
 
     clean_orgs = [_clean_orgnr(o) for o in (org_numbers or []) if len(_clean_orgnr(o)) == 9]
+    if not clean_orgs and name_query and re.fullmatch(r"[\d\s.-]+", name_query) and len(_clean_orgnr(name_query)) == 9:
+        clean_orgs = [_clean_orgnr(name_query)]
+
     if clean_orgs:
         sem_org = asyncio.Semaphore(concurrency)
 
@@ -121,6 +123,35 @@ async def search_brreg_companies(
         fetched = await asyncio.gather(*(_get_one(o) for o in clean_orgs[:max_companies]))
         rows = [x for x in fetched if x is not None]
     else:
+        page_size = min(100, max(10, max_companies))
+        max_pages = min(25, (max_companies // page_size) + 2)
+
+        async def _fetch_pages(base_params: dict[str, str]) -> list[dict]:
+            found: list[dict] = []
+            seen_local: set[str] = set()
+            for page in range(max_pages):
+                if len(found) >= max_companies:
+                    break
+                params = {**base_params, "size": str(page_size), "page": str(page)}
+                r = await client.get(BRREG_API, params=params)
+                if r.status_code != 200:
+                    break
+                payload = r.json()
+                enheter = (payload.get("_embedded") or {}).get("enheter") or []
+                if not enheter:
+                    break
+                for raw in enheter:
+                    row = parse_enhet(raw)
+                    if not row["orgNumber"] or row["orgNumber"] in seen_local:
+                        continue
+                    seen_local.add(row["orgNumber"])
+                    found.append(row)
+                    if len(found) >= max_companies:
+                        break
+                if len(enheter) < page_size:
+                    break
+            return found
+
         base_params: dict[str, str] = {}
         if name_query:
             base_params["navn"] = name_query
@@ -138,30 +169,15 @@ async def search_brreg_companies(
             base_params["konkurs"] = "false"
             base_params["underAvvikling"] = "false"
 
-        page_size = min(100, max(10, max_companies))
-        max_pages = min(25, (max_companies // page_size) + 2)
-
-        for page in range(max_pages):
-            if len(rows) >= max_companies:
-                break
-            params = {**base_params, "size": str(page_size), "page": str(page)}
-            r = await client.get(BRREG_API, params=params)
-            if r.status_code != 200:
-                break
-            payload = r.json()
-            enheter = (payload.get("_embedded") or {}).get("enheter") or []
-            if not enheter:
-                break
-            for raw in enheter:
-                row = parse_enhet(raw)
-                if not row["orgNumber"] or row["orgNumber"] in seen:
-                    continue
-                seen.add(row["orgNumber"])
-                rows.append(row)
-                if len(rows) >= max_companies:
-                    break
-            if len(enheter) < page_size:
-                break
+        rows = await _fetch_pages(base_params)
+        # If a name lookup returned 0 hits because prefilled/narrow filters excluded the match, retry nationwide by name.
+        has_narrow = bool(municipality_codes or nace_codes or org_forms or min_employees > 0 or registered_from_date)
+        if not rows and name_query and has_narrow:
+            broad_params: dict[str, str] = {"navn": name_query}
+            if exclude_bankrupt:
+                broad_params["konkurs"] = "false"
+                broad_params["underAvvikling"] = "false"
+            rows = await _fetch_pages(broad_params)
 
     if include_leadership and rows:
         sem = asyncio.Semaphore(concurrency)
